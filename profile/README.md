@@ -29,7 +29,7 @@
 | **[modern_robotics](https://github.com/robotics-study/modern_robotics)** | 강체 운동 · 정·역기구학 · 동역학 *(Modern Robotics, K. Lynch)* | `Python` | [📖 site](https://robotics-study.github.io/modern_robotics/) |
 | **[linear_algebra_to_kalman](https://github.com/robotics-study/linear_algebra_to_kalman)** | 로봇공학의 수학 — 증명 · 선형대수 · 최소제곱 · 행렬 분해 · 칼만 필터 · 최적화 *(ROB 501, J. Grizzle)* | `TypeScript` | [📖 site](https://robotics-study.github.io/linear_algebra_to_kalman/) |
 | **[mrmp_introduction](https://github.com/robotics-study/mrmp_introduction)** | 다개체 모션 플래닝 — 우선순위 · 결합 탐색(CBS) · sampling · decentralized(PIBT) · kinodynamic(MAPF-POST · db-CBS) | `C++` · `Python` | [📖 site](https://robotics-study.github.io/mrmp_introduction/) |
-| **[slam_basic](https://github.com/robotics-study/slam_basic)** | SLAM과 상태 추정. 파티클 필터 · 격자 지도 · ICP/NDT · EKF-SLAM · FastSLAM · FAST-LIO · GraphSLAM · Cartographer | `C++` · `Python` | [📖 site](https://robotics-study.github.io/slam_basic/) |
+| **[slam_basic](https://github.com/robotics-study/slam_basic)** | SLAM과 상태 추정. histogram/particle filter · MCL · 격자 지도 · ICP/NDT · DBSCAN · EKF-SLAM | `C++` · `Python` | [📖 site](https://robotics-study.github.io/slam_basic/) |
 | **[reinforce_learning_basic](https://github.com/robotics-study/reinforce_learning_basic)** | 강화학습. DQN · PPO · SAC · model-based · offline RL · RLHF를 브라우저에서 학습, 3D로 걷는 Go2와 G1 | `Python` · `TypeScript` | [📖 site](https://robotics-study.github.io/reinforce_learning_basic/) |
 
 <sub>🟢 active · 주제는 계속 추가됩니다.</sub>
@@ -40,7 +40,7 @@
 
 **Control** &nbsp;·&nbsp; `PID` &nbsp; `LQR`
 
-**State estimation** &nbsp;·&nbsp; `UKF`
+**SLAM & State** &nbsp;·&nbsp; `UKF` &nbsp; `FastSLAM` &nbsp; `FAST-LIO` &nbsp; `GraphSLAM`
 
 **Multi-agent** &nbsp;·&nbsp; `Swarm`
 
