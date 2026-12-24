@@ -40,8 +40,6 @@
 
 **Control** &nbsp;·&nbsp; `PID` &nbsp; `LQR`
 
-**SLAM & State** &nbsp;·&nbsp; `UKF` &nbsp; `FastSLAM` &nbsp; `FAST-LIO` &nbsp; `GraphSLAM`
-
 **Multi-agent** &nbsp;·&nbsp; `Swarm`
 
 <div align="center">
